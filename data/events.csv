@@ -1,0 +1,201 @@
+user_id,occurred_at,event_type,event_name,location,device,user_type
+66,2020-11-14 15:42:07,home_page,login,India,ipad mini,1
+33,2020-11-02 03:17:47,send_message,engagement,Italy,dell inspiron notebook,2
+88,2020-11-26 06:34:44,like,like,Germany,iphone 4s,3
+162,2020-11-05 17:23:06,view,send_message,Brazil,samsung galaxy,3
+97,2020-11-02 08:24:24,send_message,search,Netherlands,ipad mini,2
+133,2020-11-02 17:56:14,like,send_message,Brazil,dell inspiron notebook,3
+10,2020-11-17 17:52:40,send_message,inbox_open,India,iphone 4s,2
+94,2020-11-01 06:48:10,engagement,inbox_open,Germany,ipad mini,2
+43,2020-11-05 15:45:45,inbox_open,profile_view,India,macbook pro,2
+26,2020-11-12 01:44:22,send_message,like,Germany,dell inspiron notebook,2
+134,2020-11-29 17:32:46,home_page,profile_view,Italy,macbook pro,1
+87,2020-11-24 00:36:39,login,inbox_open,Brazil,dell inspiron notebook,1
+6,2020-11-16 22:45:39,send_message,home_page,Japan,dell inspiron notebook,3
+120,2020-11-13 22:55:59,send_message,send_message,Italy,ipad mini,3
+130,2020-11-29 09:26:49,login,home_page,Germany,samsung galaxy,3
+192,2020-11-19 22:04:13,search,like,Netherlands,iphone 5,3
+184,2020-11-08 08:19:27,home_page,engagement,India,dell inspiron notebook,2
+26,2020-11-22 18:33:43,profile_view,like,Italy,iphone 5,1
+139,2020-11-19 21:43:28,search,like,Germany,iphone 4s,3
+113,2020-11-04 16:47:51,inbox_open,inbox_open,India,ipad mini,3
+80,2020-11-12 00:35:01,engagement,search,Japan,iphone 4s,1
+157,2020-11-08 00:28:57,inbox_open,inbox_open,India,ipad mini,1
+52,2020-11-04 23:37:48,inbox_open,profile_view,Japan,samsung galaxy,3
+88,2020-11-16 15:30:20,profile_view,profile_view,UK,iphone 5,2
+125,2020-11-02 12:09:16,like,login,Netherlands,samsung galaxy,3
+49,2020-11-05 13:22:48,login,profile_view,Brazil,samsung galaxy,1
+117,2020-11-04 01:40:27,like,home_page,UK,dell inspiron notebook,2
+170,2020-11-02 23:52:29,login,home_page,Brazil,ipad mini,1
+113,2020-11-11 11:52:54,send_message,profile_view,India,ipad mini,1
+2,2020-11-28 21:38:35,profile_view,send_message,USA,iphone 5,3
+100,2020-11-13 08:45:45,login,search,UK,ipad mini,1
+184,2020-11-17 12:48:24,inbox_open,view,USA,iphone 4s,3
+72,2020-11-12 17:16:30,inbox_open,send_message,India,ipad mini,1
+90,2020-11-14 18:12:34,login,profile_view,UK,ipad mini,1
+75,2020-11-13 18:13:56,home_page,login,USA,ipad mini,3
+200,2020-11-11 22:33:30,view,view,UK,ipad mini,2
+199,2020-11-11 10:32:31,inbox_open,profile_view,UK,iphone 5,3
+94,2020-11-02 12:50:51,send_message,like,Italy,macbook pro,3
+108,2020-11-03 09:26:47,engagement,send_message,Brazil,samsung galaxy,2
+55,2020-11-25 03:40:10,search,profile_view,Germany,macbook pro,2
+123,2020-11-13 19:10:42,home_page,inbox_open,Italy,iphone 5,3
+198,2020-11-05 07:55:22,send_message,inbox_open,USA,dell inspiron notebook,2
+166,2020-11-14 16:17:09,send_message,profile_view,Netherlands,iphone 4s,2
+61,2020-11-25 00:33:18,engagement,engagement,Germany,macbook pro,1
+17,2020-11-12 08:38:24,like,view,Brazil,dell inspiron notebook,2
+100,2020-11-27 08:08:03,send_message,login,Germany,iphone 4s,1
+104,2020-11-24 19:34:55,search,engagement,India,iphone 4s,1
+42,2020-11-19 15:05:20,view,like,Germany,ipad mini,1
+103,2020-11-29 19:45:58,search,view,UK,ipad mini,2
+52,2020-11-08 21:14:06,like,search,India,macbook pro,2
+84,2020-11-17 00:51:56,home_page,profile_view,USA,dell inspiron notebook,2
+168,2020-11-07 16:08:33,profile_view,inbox_open,USA,samsung galaxy,3
+108,2020-11-18 13:45:38,inbox_open,login,UK,iphone 5,1
+190,2020-11-06 05:40:35,engagement,view,India,iphone 4s,3
+28,2020-11-18 13:17:24,profile_view,profile_view,India,iphone 4s,1
+103,2020-11-18 18:43:11,search,inbox_open,Germany,samsung galaxy,1
+11,2020-11-19 18:28:30,search,send_message,Italy,iphone 4s,2
+192,2020-11-19 14:49:09,inbox_open,inbox_open,Japan,iphone 5,3
+49,2020-11-15 23:54:57,search,search,India,ipad mini,2
+175,2020-11-29 20:26:40,profile_view,search,Brazil,dell inspiron notebook,1
+71,2020-11-24 14:02:59,login,login,Japan,dell inspiron notebook,1
+102,2020-11-23 07:53:33,home_page,search,UK,samsung galaxy,2
+142,2020-11-17 06:52:32,engagement,profile_view,USA,iphone 5,3
+96,2020-11-23 03:55:16,engagement,view,Italy,samsung galaxy,3
+54,2020-11-10 13:37:55,view,view,Japan,macbook pro,1
+200,2020-11-29 01:04:10,engagement,like,India,macbook pro,1
+192,2020-11-08 21:38:33,search,home_page,Brazil,iphone 5,1
+27,2020-11-03 10:46:04,view,home_page,India,dell inspiron notebook,3
+188,2020-11-19 09:11:12,like,search,Italy,macbook pro,1
+83,2020-11-24 14:56:26,send_message,home_page,India,iphone 5,2
+33,2020-11-23 14:37:20,home_page,view,Germany,samsung galaxy,2
+140,2020-11-27 14:27:07,view,home_page,India,macbook pro,2
+27,2020-11-13 13:44:54,send_message,like,Germany,macbook pro,3
+191,2020-11-13 13:11:39,login,like,UK,dell inspiron notebook,3
+100,2020-11-27 19:32:38,search,engagement,Germany,macbook pro,3
+168,2020-11-15 13:15:29,inbox_open,like,Japan,iphone 5,3
+199,2020-11-04 02:52:31,search,profile_view,Netherlands,dell inspiron notebook,2
+10,2020-11-23 14:44:35,send_message,login,UK,macbook pro,2
+140,2020-11-09 22:05:20,like,home_page,India,macbook pro,3
+187,2020-11-19 04:51:09,home_page,inbox_open,India,ipad mini,1
+187,2020-11-12 10:54:28,like,view,Brazil,iphone 5,3
+185,2020-11-29 19:18:56,profile_view,send_message,Japan,iphone 5,1
+61,2020-11-03 10:56:51,engagement,like,Netherlands,samsung galaxy,2
+54,2020-11-01 18:30:09,like,engagement,Germany,iphone 4s,2
+46,2020-11-29 11:26:05,home_page,engagement,Italy,ipad mini,1
+99,2020-11-26 12:02:45,engagement,like,India,ipad mini,1
+147,2020-11-20 22:11:10,view,send_message,Brazil,iphone 5,3
+72,2020-11-23 23:50:50,engagement,view,Netherlands,iphone 5,2
+193,2020-11-23 01:38:43,login,home_page,India,samsung galaxy,1
+99,2020-11-21 17:30:04,like,home_page,UK,macbook pro,3
+181,2020-11-15 05:39:09,view,profile_view,Brazil,dell inspiron notebook,3
+129,2020-11-11 17:02:39,like,inbox_open,Netherlands,dell inspiron notebook,1
+79,2020-11-18 20:32:55,view,send_message,Germany,samsung galaxy,3
+107,2020-11-09 10:24:58,home_page,login,Netherlands,iphone 5,3
+191,2020-11-14 16:28:36,engagement,login,USA,ipad mini,3
+44,2020-11-28 03:21:03,inbox_open,login,Italy,iphone 4s,3
+59,2020-11-24 01:54:55,send_message,login,Italy,macbook pro,3
+92,2020-11-12 05:16:28,home_page,home_page,India,samsung galaxy,2
+39,2020-11-28 21:45:35,home_page,profile_view,Brazil,dell inspiron notebook,3
+197,2020-11-15 04:13:21,engagement,login,Netherlands,ipad mini,1
+52,2020-11-15 03:24:41,engagement,inbox_open,Italy,samsung galaxy,1
+77,2020-11-09 09:48:15,profile_view,profile_view,Italy,macbook pro,2
+71,2020-11-09 11:30:33,login,view,Japan,macbook pro,2
+148,2020-11-11 20:17:46,send_message,engagement,Brazil,iphone 5,2
+165,2020-11-20 19:46:09,search,view,Brazil,macbook pro,2
+67,2020-11-10 13:08:06,search,inbox_open,Germany,ipad mini,1
+15,2020-11-23 05:11:05,inbox_open,home_page,Germany,iphone 4s,2
+30,2020-11-01 11:12:05,home_page,profile_view,Italy,macbook pro,1
+69,2020-11-27 22:40:37,login,search,Brazil,macbook pro,3
+61,2020-11-04 06:36:28,like,engagement,Netherlands,macbook pro,1
+27,2020-11-24 04:02:27,profile_view,inbox_open,USA,samsung galaxy,1
+106,2020-11-26 18:47:09,login,inbox_open,USA,macbook pro,3
+45,2020-11-27 02:07:49,send_message,home_page,UK,ipad mini,3
+176,2020-11-06 18:49:43,view,view,Netherlands,samsung galaxy,1
+191,2020-11-15 13:09:47,send_message,send_message,Japan,samsung galaxy,1
+98,2020-11-01 02:02:36,engagement,profile_view,Brazil,samsung galaxy,3
+145,2020-11-15 03:54:34,inbox_open,home_page,Japan,iphone 4s,1
+109,2020-11-09 15:49:16,view,login,UK,macbook pro,3
+104,2020-11-13 11:12:09,inbox_open,view,Japan,samsung galaxy,1
+43,2020-11-27 10:43:14,engagement,send_message,Brazil,samsung galaxy,2
+150,2020-11-17 18:12:50,view,view,Germany,macbook pro,1
+51,2020-11-07 09:13:08,profile_view,search,Germany,macbook pro,1
+63,2020-11-30 22:43:51,profile_view,send_message,Brazil,samsung galaxy,1
+27,2020-11-28 23:15:06,engagement,like,Netherlands,macbook pro,1
+40,2020-11-12 17:23:17,like,inbox_open,UK,samsung galaxy,3
+126,2020-11-29 05:14:03,view,login,India,ipad mini,2
+167,2020-11-13 13:25:07,profile_view,home_page,UK,macbook pro,3
+39,2020-11-11 08:05:31,search,login,Brazil,iphone 5,1
+34,2020-11-16 00:59:49,send_message,like,Japan,macbook pro,1
+181,2020-11-25 17:45:51,like,login,UK,iphone 5,3
+145,2020-11-25 15:55:01,engagement,engagement,Netherlands,samsung galaxy,1
+25,2020-11-19 21:27:33,inbox_open,engagement,Netherlands,iphone 5,3
+48,2020-11-05 13:31:24,home_page,engagement,Netherlands,iphone 4s,2
+173,2020-11-03 19:41:01,home_page,send_message,India,macbook pro,1
+126,2020-11-08 06:26:58,view,inbox_open,USA,ipad mini,1
+171,2020-11-24 02:54:41,inbox_open,engagement,India,dell inspiron notebook,3
+21,2020-11-29 00:58:24,profile_view,inbox_open,Brazil,iphone 5,2
+8,2020-11-18 08:22:43,inbox_open,inbox_open,Germany,iphone 4s,2
+48,2020-11-02 13:38:55,search,profile_view,USA,samsung galaxy,1
+148,2020-11-10 03:58:12,inbox_open,view,USA,macbook pro,3
+103,2020-11-18 08:03:15,home_page,login,Brazil,macbook pro,1
+116,2020-11-03 15:32:56,login,view,UK,samsung galaxy,3
+9,2020-11-10 04:59:54,view,profile_view,Netherlands,ipad mini,1
+195,2020-11-19 18:01:45,profile_view,inbox_open,Italy,samsung galaxy,3
+89,2020-11-17 17:16:10,send_message,like,USA,iphone 4s,2
+15,2020-11-23 18:05:57,engagement,send_message,India,iphone 5,1
+5,2020-11-17 19:19:38,profile_view,login,Brazil,ipad mini,1
+3,2020-11-18 09:25:46,profile_view,home_page,Netherlands,samsung galaxy,1
+24,2020-11-13 07:59:57,profile_view,like,Netherlands,iphone 5,2
+194,2020-11-25 03:40:26,view,search,India,dell inspiron notebook,1
+163,2020-11-03 09:56:28,search,send_message,USA,iphone 4s,1
+10,2020-11-01 03:24:07,send_message,view,Italy,iphone 4s,1
+63,2020-11-03 20:35:54,view,inbox_open,Germany,iphone 5,1
+47,2020-11-18 05:58:10,engagement,like,India,macbook pro,1
+111,2020-11-12 03:38:34,engagement,view,Brazil,dell inspiron notebook,1
+64,2020-11-20 21:53:49,home_page,inbox_open,UK,macbook pro,1
+46,2020-11-26 19:52:52,send_message,inbox_open,Netherlands,dell inspiron notebook,1
+82,2020-11-18 14:24:52,send_message,engagement,Netherlands,macbook pro,2
+87,2020-11-21 05:36:07,profile_view,inbox_open,Japan,samsung galaxy,3
+44,2020-11-29 18:41:38,profile_view,profile_view,UK,iphone 4s,3
+104,2020-11-27 19:12:25,view,engagement,Japan,ipad mini,1
+187,2020-11-13 14:02:21,send_message,home_page,Italy,iphone 5,2
+143,2020-11-19 11:24:08,home_page,profile_view,Netherlands,samsung galaxy,2
+40,2020-11-03 21:05:41,send_message,send_message,India,ipad mini,2
+131,2020-11-25 09:14:50,engagement,engagement,USA,iphone 4s,1
+130,2020-11-19 02:38:47,profile_view,view,Brazil,ipad mini,3
+68,2020-11-14 23:11:30,profile_view,like,India,ipad mini,1
+151,2020-11-29 20:08:34,view,search,Japan,dell inspiron notebook,2
+75,2020-11-16 00:45:50,view,search,India,samsung galaxy,2
+194,2020-11-02 09:21:36,profile_view,engagement,India,dell inspiron notebook,1
+186,2020-11-19 02:37:12,search,profile_view,Germany,dell inspiron notebook,2
+108,2020-11-14 17:27:46,profile_view,home_page,India,iphone 5,2
+107,2020-11-12 06:44:37,view,engagement,Germany,samsung galaxy,2
+178,2020-11-09 19:22:09,home_page,home_page,Netherlands,dell inspiron notebook,1
+169,2020-11-24 11:28:39,send_message,engagement,USA,macbook pro,2
+102,2020-11-21 10:35:01,like,inbox_open,India,iphone 5,2
+160,2020-11-20 20:23:45,engagement,like,India,iphone 4s,2
+162,2020-11-11 20:07:54,inbox_open,login,Brazil,iphone 4s,3
+10,2020-11-17 18:09:12,login,send_message,Japan,macbook pro,1
+157,2020-11-28 16:14:13,send_message,home_page,Brazil,samsung galaxy,2
+45,2020-11-13 22:33:16,login,inbox_open,Germany,iphone 5,1
+15,2020-11-17 12:48:52,search,like,Italy,iphone 4s,2
+74,2020-11-06 08:41:01,profile_view,home_page,Brazil,iphone 5,3
+60,2020-11-14 02:33:09,send_message,like,Germany,macbook pro,2
+150,2020-11-03 02:55:10,home_page,login,Brazil,macbook pro,3
+157,2020-11-16 15:32:15,home_page,profile_view,Italy,iphone 4s,3
+26,2020-11-20 14:09:24,like,profile_view,UK,dell inspiron notebook,1
+77,2020-11-12 15:35:50,search,send_message,India,iphone 4s,1
+61,2020-11-06 19:17:15,profile_view,login,Germany,iphone 4s,2
+188,2020-11-02 01:04:44,inbox_open,profile_view,Japan,samsung galaxy,2
+125,2020-11-15 04:07:00,view,view,USA,iphone 5,1
+30,2020-11-21 09:14:15,inbox_open,send_message,Netherlands,samsung galaxy,1
+85,2020-11-14 03:19:23,send_message,profile_view,Italy,macbook pro,1
+148,2020-11-09 12:08:20,login,engagement,Italy,dell inspiron notebook,2
+166,2020-11-28 06:27:24,like,search,Netherlands,samsung galaxy,3
+131,2020-11-04 22:16:48,home_page,like,India,iphone 4s,3
+53,2020-11-01 18:14:27,profile_view,send_message,Italy,iphone 4s,3
+13,2020-11-18 03:07:36,view,login,Italy,dell inspiron notebook,3
+163,2020-11-01 21:47:26,send_message,engagement,UK,macbook pro,3
+38,2020-11-10 22:23:34,like,view,Italy,iphone 4s,2
